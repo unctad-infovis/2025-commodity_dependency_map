@@ -263,10 +263,10 @@ function ChartMap({ values, type_data }) {
           visible: false
         },
         // Using the function to create mapline series
-        createMaplineSeries('Dashed Borders', dashedborders, 'Dash'),
-        createMaplineSeries('Dotted Borders', dottedborders, 'Dot'),
-        createMaplineSeries('Dash Dotted Borders', dashdottedborders, 'DashDot'),
         createMaplineSeries('Plain Borders', plainborders, 'Solid'),
+        createMaplineSeries('Dash Dotted Borders', dashdottedborders, 'DashDot'),
+        createMaplineSeries('Dotted Borders', dottedborders, 'Dot'),
+        createMaplineSeries('Dashed Borders', dashedborders, 'Dash'),
       ],
       subtitle: {
         text: null,
