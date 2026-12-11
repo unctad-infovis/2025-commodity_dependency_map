@@ -115,7 +115,7 @@ function ChartMap({ values, type_data }) {
             y: 10
           }
         },
-        enabled: true,
+        enabled: false,
         filename: '2025-unctad_commodity_dependency_map'
       },
       legend: {
